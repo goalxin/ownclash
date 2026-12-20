@@ -45,21 +45,21 @@ ruleset=🐟 漏网之鱼,[]FINAL
 custom_proxy_group=🍃 应用净化`select`[]REJECT`[]DIRECT
 custom_proxy_group=🛑 全球拦截`select`[]REJECT`[]DIRECT
 
-custom_proxy_group=🎯 全球直连`select`[]DIRECT`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=🎯 全球直连`select`[]DIRECT`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
 
-custom_proxy_group=🚀 强制代理`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=🚀 强制代理`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
 
-custom_proxy_group=👽 Gemini`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
-custom_proxy_group=👽 AI`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=👽 Gemini`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=👽 AI`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
 
-custom_proxy_group=👯‍♂️ TikTok`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
-custom_proxy_group=📲 电报信息`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
-custom_proxy_group=Ⓜ️ 微软服务`select`[]DIRECT`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
-custom_proxy_group=🌍 国外媒体`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
-custom_proxy_group=📢 谷歌FCM`select`[]DIRECT`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
-custom_proxy_group=🍎 苹果服务`select`[]DIRECT`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
-custom_proxy_group=🚀 节点选择`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
-custom_proxy_group=🐟 漏网之鱼`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=👯‍♂️ TikTok`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=📲 电报信息`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=Ⓜ️ 微软服务`select`[]DIRECT`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=🌍 国外媒体`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=📢 谷歌FCM`select`[]DIRECT`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=🍎 苹果服务`select`[]DIRECT`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=🚀 节点选择`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
+custom_proxy_group=🐟 漏网之鱼`select`[]自动节点`[]ION-负载均衡`[]LL-负载均衡`[]CC-负载均衡`[]RS-负载均衡`[]DIRECT`[]手动负载均衡-哈希`[]指定负载A`[]指定负载B`[]香港-自动`[]台湾-自动`[]新加坡-自动`[]美国-自动`[]CF-省流负载`[]日本-低频`[]REJECT
 
 ; ================= 3. 负载均衡池与指定负载 =================
 ; CF 聚合负载：直接匹配节点，拉长检测周期至 600 秒（10分钟），避免套娃重复发请求
@@ -69,6 +69,7 @@ custom_proxy_group=CF-省流负载`load-balance`(CF|电信|优选)`http://cp.clo
 custom_proxy_group=ION-负载均衡`load-balance`[]ION-优选01`[]ION-优选02`[]ION-优选03`[]ION-优选04`[]ION-优选05`http://www.gstatic.com/generate_204`60,round-robin
 custom_proxy_group=LL-负载均衡`load-balance`[]LL-优选01`[]LL-优选02`[]LL-优选03`[]LL-优选04`[]LL-优选05`http://www.gstatic.com/generate_204`60,round-robin
 custom_proxy_group=CC-负载均衡`load-balance`[]CC-优选01`[]CC-优选02`[]CC-优选03`[]CC-优选04`[]CC-优选05`http://www.gstatic.com/generate_204`60,consistent-hashing
+custom_proxy_group=RS-负载均衡`load-balance`[]RS-优选01`[]RS-优选02`[]RS-优选03`[]RS-优选04`[]RS-优选05`http://www.gstatic.com/generate_204`60,consistent-hashing
 custom_proxy_group=手动负载均衡-哈希`load-balance`[]负载-01`[]负载-02`[]负载-03`[]负载-04`[]负载-05`http://www.gstatic.com/generate_204`60,consistent-hashing
 
 ; 指定负载A 与 指定负载B
@@ -76,7 +77,7 @@ custom_proxy_group=指定负载A`select`.*
 custom_proxy_group=指定负载B`select`.*
 
 ; 全局高灵敏自动优选：彻底排除 CF/优选/JP 节点，避免高频轮询消耗 Workers 配额
-custom_proxy_group=自动节点`url-test`(ion|ION|cc|ccla|CC|CCLA|ll|LL)`http://www.gstatic.com/generate_204`45,50,2000
+custom_proxy_group=自动节点`url-test`(ion|ION|cc|ccla|CC|CCLA|ll|LL|rs|RS)`http://www.gstatic.com/generate_204`45,50,2000
 
 ; ================= 4. 手动选择池（负载 1-5） =================
 custom_proxy_group=负载-01`select`.*
@@ -107,13 +108,20 @@ custom_proxy_group=CC-优选03`url-test`(CC-HY2)`http://www.gstatic.com/generate
 custom_proxy_group=CC-优选04`fallback`(CC-HY2)`http://www.gstatic.com/generate_204`30,,2000
 custom_proxy_group=CC-优选05`url-test`(CC-HY2)`http://www.gstatic.com/generate_204`60,100,2000
 
+; RS 优选 5 通道
+custom_proxy_group=RS-优选01`url-test`(RS-HY2)`http://www.gstatic.com/generate_204`30,15,2000
+custom_proxy_group=RS-优选02`url-test`(RS-HY2)`http://www.gstatic.com/generate_204`45,30,2000
+custom_proxy_group=RS-优选03`url-test`(RS-HY2)`http://www.gstatic.com/generate_204`60,50,2000
+custom_proxy_group=RS-优选04`fallback`(RS-HY2)`http://www.gstatic.com/generate_204`30,,2000
+custom_proxy_group=RS-优选05`url-test`(RS-HY2)`http://www.gstatic.com/generate_204`60,100,2000
+
 ; ================= 6. 地区自动组（JP 特别优化） =================
 custom_proxy_group=香港-自动`url-test`(广港|香港|HK|Hong Kong|🇭🇰|HongKong)`http://www.gstatic.com/generate_204`45,30,2000
 custom_proxy_group=台湾-自动`url-test`(广台|台湾|台灣|TW|Tai Wan|🇹🇼|TaiWan|Taiwan)`http://www.gstatic.com/generate_204`45,30,2000
 ; 日本节点同样走 CF Workers，检测周期放宽至 600 秒，容差拉大至 100ms
 custom_proxy_group=日本-低频`url-test`(广日|日本|JP|川日|东京|大阪|泉日|埼玉|沪日|深日|🇯🇵|Japan)`http://cp.cloudflare.com/generate_204`600,100,3000
 custom_proxy_group=新加坡-自动`url-test`(广新|新加坡|SG|坡|狮城|🇸🇬|Singapore)`http://www.gstatic.com/generate_204`45,30,2000
-custom_proxy_group=美国-自动`url-test`(广美|美|ion|ll|LL|cc|CC|US|纽约|波特兰|达拉斯|俄勒|凤凰城|费利蒙|硅谷|拉斯|洛杉|圣何塞|圣克拉|西雅|芝加|🇺🇸|United States)`http://www.gstatic.com/generate_204`45,30,2000
+custom_proxy_group=美国-自动`url-test`(广美|美|ion|ll|LL|cc|CC|rs|RS|US|纽约|波特兰|达拉斯|俄勒|凤凰城|费利蒙|硅谷|拉斯|洛杉|圣何塞|圣克拉|西雅|芝加|🇺🇸|United States)`http://www.gstatic.com/generate_204`45,30,2000
 
 enable_rule_generator=true
 overwrite_original_rules=true
